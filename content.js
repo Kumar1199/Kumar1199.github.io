@@ -11,7 +11,7 @@ window.PORTFOLIO = {
   name: "Manikanta Kumar",
   role: "AI Engineer & Trainer",
   topLeft: ["AI engineer", "AI & ML technical trainer"],
-  topRight: "Kakinada, Andhra Pradesh",
+  topRight: "Delhi, India",
   tagline: "I turn data into AI tools and clear answers, and teach university students to do the same.",
   // A photo cut out from its background (transparent PNG), e.g. "assets/portrait.png"
   portrait: "assets/portrait.webp",
@@ -37,7 +37,7 @@ window.PORTFOLIO = {
       ["Industry", "Axion Ray, Aditya Innovation Centre, Delphi TVS"],
       ["Now", "Trainer and AI builder, Geeta University"],
       ["Studied", "B.Tech, Aditya Engineering College"],
-      ["Based in", "Kakinada, Andhra Pradesh"],
+      ["Based in", "Delhi, India"],
       ["Focus", "RAG, AI agents and machine learning"],
     ],
     photo: "assets/about.jpg",
@@ -167,7 +167,7 @@ window.PORTFOLIO = {
     instagram: "https://www.instagram.com/lts_me_kumar/",
   },
 
-  city: "Kakinada",
+  city: "Delhi",
   timeZone: "Asia/Kolkata",
   timeZoneLabel: "IST",
 
