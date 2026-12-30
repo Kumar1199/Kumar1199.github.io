@@ -331,6 +331,7 @@ const jobs = $(".jobs"), jobRows = $$(".jobs > li");
 const links = $$(".nav a:not(.brand)"), spots = links.map(a => $(a.hash)), blobs = $$(".bg i");
 function onScroll() {
   const y = scrollY, max = document.documentElement.scrollHeight - innerHeight;
+  document.body.classList.toggle("scrolled", y > innerHeight * .5);
   $(".progress").style.transform = `scaleY(${max > 0 ? y / max : 0})`;
   $(".nav").classList.toggle("away", y < innerHeight * .5);
   const jr = jobs.getBoundingClientRect(), mark = innerHeight * .6;

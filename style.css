@@ -50,7 +50,7 @@ em{font-style:normal;color:var(--soft)}
 .hello{font:600 clamp(26px,2.6vw,42px)/1 var(--caveat,Caveat,cursive);animation:in .5s .2s both}
 .intro h1{font:400 clamp(38px,5vw,84px)/1.04 var(--display);text-transform:uppercase;margin:6px 0 10px}
 .intro .role{font:400 clamp(16px,1.5vw,24px)/1.2 var(--display);color:var(--soft);text-transform:uppercase;animation:in .5s .6s both}
-.intro .tag{margin-top:8px;max-width:max(210px,23vw);font-size:15px;animation:in .5s .8s both}.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px;animation:in .5s .95s both}.more-work{margin:34px auto 0;display:flex}.results [hidden]{display:none}
+.intro .tag{margin-top:8px;max-width:max(210px,23vw);font-size:15px;animation:in .5s .8s both}.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px;animation:in .5s .95s both}.btn.more-work{margin:34px auto 0;display:flex}.results [hidden]{display:none}
 .stats{position:absolute;z-index:2;right:var(--pad);bottom:7vh;width:min(230px,24vw);animation:in .5s .8s both}
 .stats li{display:flex;align-items:center;gap:16px;padding:9px 0;border-bottom:1px solid var(--line);font-size:13px;line-height:1.3}
 .stats li:last-child{border:0}
@@ -244,10 +244,10 @@ footer{border-top:1px solid var(--line);padding:46px var(--pad) 26px;margin-top:
 @media(max-width:820px){
  .nav a{padding:7px 10px;font-size:13px}.nav .brand{width:30px;height:30px;margin-right:2px}
  .hero{min-height:640px}.word{height:25vh}
- .portrait{height:62%;width:100%;bottom:16%}
+ .portrait{height:62%;width:100%;bottom:21%}
  .portrait figure{height:auto;width:100%;max-width:560px}.portrait blockquote{display:none}
- .hero::after{height:62%;background:linear-gradient(transparent,var(--bg) 45%,var(--bg) 75%,transparent)}
- .intro{bottom:120px;max-width:none;right:var(--pad)}
+ .hero::after{height:62%;background:linear-gradient(transparent 22%,color-mix(in srgb,var(--bg) 88%,transparent) 46%,var(--bg) 56%,var(--bg) 80%,transparent)}
+ .intro{bottom:134px;max-width:none;right:var(--pad)}
  .intro h1{font-size:clamp(40px,12vw,64px)} .intro .tag{max-width:none}.metric{aspect-ratio:2/1}
  .stats{left:var(--pad);right:var(--pad);bottom:52px;width:auto;display:flex;gap:14px}
  .stats li{flex:1;flex-direction:column;align-items:flex-start;gap:3px;border:0;padding:0;font-size:12px}
@@ -265,6 +265,12 @@ footer{border-top:1px solid var(--line);padding:46px var(--pad) 26px;margin-top:
  .step{margin-top:0!important}.step>i{left:-25px;top:34px!important}
  .globe canvas{max-width:300px}
  .legal{padding-right:0;padding-bottom:40px}
+ .toggle{transition:opacity .3s,visibility .3s}.scrolled .toggle{opacity:0;visibility:hidden}
+ .topr{flex:none}.topr nav{gap:2px 10px;flex-wrap:nowrap}.hello,.intro h1{text-shadow:0 1px 14px rgb(20 14 20/.75)}.topr a{padding:6px 0;font-size:12px}.legal a{padding:10px 0}
+ .metric{aspect-ratio:3/1}.metric b{font-size:46px}.results{gap:34px}
+ #skills .card{padding:18px 20px}#skills .three{gap:12px}
+ .cgrid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin:16px calc(var(--pad)*-1) 0;padding:0 var(--pad) 14px;scroll-padding:var(--pad);scrollbar-width:thin;scrollbar-color:var(--accent) transparent}
+ .cgrid .card{flex:0 0 78%;scroll-snap-align:start}
 }
 @media(max-width:460px){form.card{grid-template-columns:1fr}.nav .brand{display:none}}
 @media(prefers-reduced-motion:reduce){
