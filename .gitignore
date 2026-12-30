@@ -1,0 +1,11 @@
+# Only the website files below are ever uploaded.
+/*
+!/.gitignore
+!/.nojekyll
+!/README.md
+!/index.html
+!/content.js
+!/script.js
+!/style.css
+!/assets/
+/assets/student360.jpg
